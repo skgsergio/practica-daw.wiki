@@ -1,0 +1,1 @@
+Aquí estará la bitácora de desarrollo de la práctica
